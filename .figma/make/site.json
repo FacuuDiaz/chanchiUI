@@ -1,0 +1,10 @@
+{
+  "description": "Showcase UX design projects with detailed case study previews and a personal bio to attract clients and highlight professional expertise.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
